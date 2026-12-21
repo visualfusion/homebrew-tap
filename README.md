@@ -1,12 +1,12 @@
 # visualfusion Homebrew Tap
 
-Official Homebrew Cask tap for native macOS apps by [visualfusion](https://www.visualfusion.de).
+Official Homebrew Cask tap for native macOS apps by [visualfusion](https://www.visualfusion.de/en).
 
 ## Available Casks
 
 | Cask | Description | Requirements | Website |
 | --- | --- | --- | --- |
-| `projectpulse` | Lightweight native macOS Git dashboard | macOS 26+ (Tahoe) | [visualfusion.de/projectpulse](https://www.visualfusion.de/projectpulse) |
+| `projectpulse` | Lightweight native macOS Git dashboard | macOS 26+ (Tahoe) | [visualfusion.de/projectpulse](https://www.visualfusion.de/en/projectpulse) |
 
 ## Installation & Usage
 
@@ -41,6 +41,6 @@ brew uninstall --cask --zap projectpulse
 
 ## Links
 
-- [ProjectPulse](https://www.visualfusion.de/projectpulse)
-- [visualfusion](https://www.visualfusion.de)
+- [ProjectPulse](https://www.visualfusion.de/en/projectpulse)
+- [visualfusion](https://www.visualfusion.de/en)
 - [Report a Cask Issue](https://github.com/visualfusion/homebrew-tap/issues)

@@ -5,7 +5,7 @@ cask "projectpulse" do
   url "https://www.visualfusion.de/projectpulse/ProjectPulse-#{version}.dmg"
   name "ProjectPulse"
   desc "Lightweight native macOS Git dashboard"
-  homepage "https://www.visualfusion.de/projectpulse"
+  homepage "https://www.visualfusion.de/en/projectpulse"
 
   livecheck do
     url "https://www.visualfusion.de/projectpulse/appcast.xml"
