@@ -1,11 +1,11 @@
 cask "projectpulse" do
-  version "1.1.1"
-  sha256 "dc90de5642530855911839ee6fc1859526f5ecd9e9f04a84b1f783b311aefd6d"
+  version "1.2.0"
+  sha256 "ab307fc5d0594f06efc312bc617f8616ceeec50071a4b215ab6e688a2d1d8256"
 
   url "https://www.visualfusion.de/projectpulse/ProjectPulse-#{version}.dmg"
   name "ProjectPulse"
   desc "Lightweight native macOS Git dashboard"
-  homepage "https://www.visualfusion.de/en/projectpulse"
+  homepage "https://www.visualfusion.de/projectpulse"
 
   livecheck do
     url "https://www.visualfusion.de/projectpulse/appcast.xml"
