@@ -1,6 +1,6 @@
 cask "projectpulse" do
-  version "1.2.1"
-  sha256 "d178bd6c6bd9e52b8f06eec4b04acb8fe3d593af43650c196550ed2ee6c75a3d"
+  version "1.2.2"
+  sha256 "235cfe67652b396d1e9ca7e0d83234b8228ca33b3c05fea59a4ae4208188c3d7"
 
   url "https://www.visualfusion.de/projectpulse/ProjectPulse-#{version}.dmg"
   name "ProjectPulse"
